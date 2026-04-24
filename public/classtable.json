@@ -1,0 +1,20 @@
+[
+  {
+    "Name": "Task Planner",
+    "Category": "Productivity",
+    "Featured": "X",
+    "Score": "82"
+  },
+  {
+    "Name": "Color Picker",
+    "Category": "Design",
+    "Featured": null,
+    "Score": "64"
+  },
+  {
+    "Name": "JSON Formatter",
+    "Category": "Developer",
+    "Featured": "X",
+    "Score": "91"
+  }
+]
